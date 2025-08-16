@@ -1,0 +1,8 @@
+D:\Проеты с#\конс\bin\Debug\конс.exe.config
+D:\Проеты с#\конс\bin\Debug\конс.exe
+D:\Проеты с#\конс\bin\Debug\конс.pdb
+D:\Проеты с#\конс\obj\Debug\конс.csproj.AssemblyReference.cache
+D:\Проеты с#\конс\obj\Debug\конс.csproj.SuggestedBindingRedirects.cache
+D:\Проеты с#\конс\obj\Debug\конс.csproj.CoreCompileInputs.cache
+D:\Проеты с#\конс\obj\Debug\конс.exe
+D:\Проеты с#\конс\obj\Debug\конс.pdb
